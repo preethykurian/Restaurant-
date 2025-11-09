@@ -3,3 +3,6 @@ bill=item1+item2+item3
 print bill
 if bill> 50 the give 20% disocunt else no discount
 print revsied bill
+add coupon system
+if the customer is regular add points.
+if 50 points give 10 OMR reduction
